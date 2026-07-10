@@ -1,0 +1,25 @@
+# Android / Kotlin / Gradle
+*.iml
+.gradle/
+build/
+local.properties
+.idea/
+.DS_Store
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.log
+*.hprof
+*.aar
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.vscode/
+*.swp
+*.swo
+
+# OS
+Thumbs.db

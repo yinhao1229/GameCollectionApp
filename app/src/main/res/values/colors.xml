@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 粉色主题色板 -->
+    <color name="pink_light">#FFF0F5</color>
+    <color name="pink_main">#FFB6C1</color>
+    <color name="pink_primary">#FF69B4</color>
+    <color name="pink_dark">#FF1493</color>
+    <color name="pink_deep">#E91E8C</color>
+    <color name="pink_soft">#FFE4E1</color>
+    <color name="pink_background">#FFF0F5</color>
+    <color name="pink_surface">#FFFFFF</color>
+    <color name="pink_container">#FFE4F0</color>
+    <color name="pink_muted">#D4A5B5</color>
+
+    <!-- 棋盘 -->
+    <color name="board_bg">#F5DEB3</color>
+    <color name="board_line">#8B4513</color>
+    <color name="stone_black">#2F2F2F</color>
+    <color name="stone_white">#F5F5F5</color>
+    <color name="gold">#FFD700</color>
+
+    <!-- 卡片渐变（代码层实现） -->
+    <color name="card_active_start">#FFD6EC</color>
+    <color name="card_active_end">#FFF0F5</color>
+    <color name="card_coming_bg">#F0E8E8</color>
+    <color name="card_disabled_text">#B0A0A0</color>
+
+    <!-- 文字 -->
+    <color name="text_dark">#2D1B26</color>
+    <color name="text_light">#FFFFFF</color>
+    <color name="text_muted">#887377</color>
+    <color name="white">#FFFFFF</color>
+    <color name="shadow">#1A000000</color>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">🌸 萌萌棋乐园</string>
+    <string name="game_gomoku">五子棋</string>
+    <string name="game_xiangqi">中国象棋</string>
+    <string name="game_junqi">军棋</string>
+    <string name="game_weiqi">围棋</string>
+    <string name="game_tiaoqi">跳棋</string>
+    <string name="game_guoji">国际象棋</string>
+    <string name="coming_soon">即将上线</string>
+    <string name="pvp_mode">👫 双人对战</string>
+    <string name="pve_mode">🤖 人机对战</string>
+    <string name="undo">↩ 悔棋</string>
+    <string name="restart">🔄 重新开始</string>
+    <string name="back">← 返回</string>
+    <string name="turn_black">🐼 黑棋走</string>
+    <string name="turn_white">🐰 白棋走</string>
+    <string name="black_wins">🎉 熊猫棋获胜！</string>
+    <string name="white_wins">🎉 兔子棋获胜！</string>
+    <string name="draw">🤝 平局</string>
+    <string name="select_mode">选择游戏模式</string>
+    <string name="difficulty_easy">🌱 简单</string>
+    <string name="difficulty_medium">🌸 普通</string>
+    <string name="difficulty_hard">🔥 困难</string>
+    <string name="waiting_ai">🤔 AI思考中…</string>
+    <string name="settings">设置</string>
+    <string name="nickname">小朋友</string>
+</resources>
