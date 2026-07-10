@@ -9,3 +9,9 @@
 .cxx
 local.properties
 /app/build
+/app/libs/
+/build_apk.sh
+gradlew
+gradlew.bat
+gradle/wrapper/gradle-wrapper.jar
+gradle/wrapper/gradle-wrapper.properties
