@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 粉色圆形背景 -->
+    <path
+        android:fillColor="#FF69B4"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0" />
+    <!-- 游戏手柄图标 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,42h36v24h-36z"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF" />
+    <path
+        android:fillColor="#FF69B4"
+        android:pathData="M40,48h8v8h-8z" />
+    <path
+        android:fillColor="#FF69B4"
+        android:pathData="M60,48h8v8h-8z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,54h12v4h-12z" />
+</vector>
